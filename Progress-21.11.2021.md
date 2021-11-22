@@ -1,0 +1,5 @@
+
+* 21.11.21 Get PsychoPy running on my computer.
+* _21.11.20 Research of 3D models of robotic and prosthetic hands for a paralell project that could be relevant for the team._
+* 21.11.15 Final LC sent. 21.11.19 Final approval of the LC (by Martyna).
+* 21.10.12 First contact. 21.10.28 First draft of the LC. 21.10.29 First meeting.
