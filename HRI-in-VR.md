@@ -3,6 +3,7 @@
 **Source Code**
 
 **Links**
+- file:///Users/edm/Downloads/Multimodal-Multisensory_Experiments_Design_and_Imp.pdf
 
 **Progress**
 * 21.11.22 Clarify task with Kassandra and Kika, publish issue 5 on stimulus and reply to present issues. Continue notes on the study we are replicating!
