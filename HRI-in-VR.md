@@ -1,4 +1,4 @@
-
+==Progress==
 * 21.11.21 Get PsychoPy running on my computer.
 * 21.11.20 _Research of 3D models of robotic and prosthetic hands for a paralell project that could be relevant for the team._
 * 21.11.15 Final LC sent. 21.11.19 Final approval of the LC (by Martyna).
