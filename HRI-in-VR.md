@@ -7,7 +7,7 @@
 
 **Progress**
 * 21.11.22 Clarify task with Kassandra and Kika. Go ahead!
-- Check article for Kika and publish key ideas as issue 
+** Check article for Kika and publish key ideas as issue 
 -- https://www.researchgate.net/publication/347327045_Multimodal-Multisensory_Experiments_Design_and_Implementation
 - Publish issue on stimulus ideas
 - Reply to present issues. 
