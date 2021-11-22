@@ -3,7 +3,6 @@
 **Source Code**
 
 **Links**
-- Multimodal-Multisensory_Experiments_Design_and_Imp.pdf
 
 **Progress**\
 21.11.22 Clarify task with Kassandra and Kika. Go ahead!\
