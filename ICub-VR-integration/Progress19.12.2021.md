@@ -4,4 +4,4 @@
 
 - so, i used c++ and iCub simulator and made iCub moving eyes
 
-[2021-12-19_20-16-34.mkv](uploads/5be37a33a9799492107107ec877f6c83/2021-12-19_20-16-34.mkv)
+![video](uploads/498bb3fd47e016403343736698ea0575/2021-12-19_20-16-34.mp4)
