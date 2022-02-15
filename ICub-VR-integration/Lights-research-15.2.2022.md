@@ -31,7 +31,8 @@ ARDUINO + LEDs
 UPDATE:
 
 we can run python script from cpp like this:
-`#include <iostream>
+```
+#include <iostream>
 #include<stdlib.h>
 #include<string.h>
 using namespace std;
@@ -40,4 +41,5 @@ int main() {
    strcpy(cmd,"python3 hello.py");
    system(cmd);
    return 0;
-}`
+}
+```
