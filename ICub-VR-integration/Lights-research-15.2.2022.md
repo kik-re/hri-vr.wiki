@@ -28,4 +28,16 @@ ARDUINO + LEDs
 - i want to try this the following week, bcs i can use arduino and leds i already have...
 
 
+UPDATE:
 
+we can run python script from cpp like this:
+`#include <iostream>
+#include<stdlib.h>
+#include<string.h>
+using namespace std;
+int main() {
+   char cmd[100];
+   strcpy(cmd,"python3 hello.py");
+   system(cmd);
+   return 0;
+}`
