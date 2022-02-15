@@ -20,7 +20,7 @@ which i think is also possible from cpp
 ARDUINO + LEDs
 
 
-- my backup plan is to use arduino to control some type of lights, most basic is turn on and off led lights, it is possible using serial comunication and python, like in 
+- my backup plan is to use arduino to control some type of lights, most basic is turn on and off led diodes, it is possible using serial comunication and python, like in 
 [this tutorial](https://create.arduino.cc/projecthub/ansh2919/serial-communication-between-python-and-arduino-e7cce0)
 
 - maybe there is similar lib for cpp
