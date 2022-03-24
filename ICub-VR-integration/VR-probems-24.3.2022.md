@@ -9,6 +9,8 @@ So, as in issue, i run `grep "Direct mode:" ~/.steam/steam/logs/vrcompositor.txt
 
 I found this : ![Screenshot_from_2022-03-24_16-35-16](uploads/1988bbb8d4caacf73e62e9ddbf8b5fc5/Screenshot_from_2022-03-24_16-35-16.png)
 
+And [this source](https://www.cgl.ucsf.edu/chimera/data/linux-vr-oct2018/ubuntuvr.html) also said to upgrade graphic drivers.
+
 So i already installed nvidia384 gpu driver, but there are some more steps to do in bios and mok.
 
 - this is maybe useful tutorial how to install driver - `https://gist.github.com/bitsurgeon/b0f4440984c9e60dcd8fe8bbc346c029`
