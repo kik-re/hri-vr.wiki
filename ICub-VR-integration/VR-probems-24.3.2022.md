@@ -4,3 +4,7 @@ We were trying to connect HTC to it.
 
 1. problem was that HDMI cable didnt work, so we switched to display port cable and it run on Windows normally
 2. problem is that when running on Ubuntu, nothing shows into goggles, but we can see VR environement on the laptop screen. Same thing is described [here ](https://www.reddit.com/r/Vive/comments/bkq3zh/htc_vive_pro_linux_steamvr_headset_display/).
+
+So, as in issue, i run `grep "Direct mode:" ~/.steam/steam/logs/vrcompositor.txt` and the result was disabled, so we should try to enable it.
+
+I found this ![Screenshot_from_2022-03-24_16-35-16](uploads/1988bbb8d4caacf73e62e9ddbf8b5fc5/Screenshot_from_2022-03-24_16-35-16.png)
