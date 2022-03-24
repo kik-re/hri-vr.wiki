@@ -7,4 +7,5 @@ We were trying to connect HTC to it.
 
 So, as in issue, i run `grep "Direct mode:" ~/.steam/steam/logs/vrcompositor.txt` and the result was disabled, so we should try to enable it.
 
-I found this ![Screenshot_from_2022-03-24_16-35-16](uploads/1988bbb8d4caacf73e62e9ddbf8b5fc5/Screenshot_from_2022-03-24_16-35-16.png)
+I found this : ![Screenshot_from_2022-03-24_16-35-16](uploads/1988bbb8d4caacf73e62e9ddbf8b5fc5/Screenshot_from_2022-03-24_16-35-16.png)
+
