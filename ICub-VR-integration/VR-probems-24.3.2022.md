@@ -9,8 +9,11 @@ So, as in issue, i run `grep "Direct mode:" ~/.steam/steam/logs/vrcompositor.txt
 
 I found this : ![Screenshot_from_2022-03-24_16-35-16](uploads/1988bbb8d4caacf73e62e9ddbf8b5fc5/Screenshot_from_2022-03-24_16-35-16.png)
 
-So i already installed nvidia384 gpu driver, but there are some more steps to do in bios and mok
+So i already installed nvidia384 gpu driver, but there are some more steps to do in bios and mok.
 
+- this is maybe useful tutorial how to install driver - `https://gist.github.com/bitsurgeon/b0f4440984c9e60dcd8fe8bbc346c029`
+
+- `sudo mokutil --import /var/lib/shim-signed/mok/MOK.der` - as i already installed package, via this we are setting password and in next computer start we can access mok, but i am not sure what to do there
 
 
 3. potential problem is that in original open-vr-headset-ros they used amd cpu and amd gpu and we are using intel and have 2 gpus ![image](uploads/634caca4ca60319e724ef1347be7189a/image.png).
