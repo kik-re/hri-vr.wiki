@@ -19,3 +19,10 @@ So i already installed nvidia384 gpu driver, but there are some more steps to do
 
 
 3. potential problem is that in original open-vr-headset-ros they used amd cpu and amd gpu and we are using intel and have 2 gpus ![image](uploads/634caca4ca60319e724ef1347be7189a/image.png).
+
+
+------------------------------------
+
+25.3.2022
+
+ I have tried to change SteamVR version to Beta, and old Linux version, but the result didt change.
