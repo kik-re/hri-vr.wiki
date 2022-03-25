@@ -36,3 +36,5 @@ I am looking for a solution in these issues:
 [1](https://github.com/ValveSoftware/SteamVR-for-Linux/issues/334)
 [2](https://github.com/ValveSoftware/SteamVR-for-Linux/issues/438)
 [3](https://github.com/ValveSoftware/SteamVR-for-Linux/issues/438)
+
+In readme of steam vr for linux repo they say `The VR status window isn't currently aware of direct mode being enabled or not, so the "enable direct mode" and "disable direct mode" buttons should not be used; direct mode is automatically enabled where supported` so we need to find out how to make direct mode supported
