@@ -26,3 +26,7 @@ So i already installed nvidia384 gpu driver, but there are some more steps to do
 25.3.2022
 
  I have tried to change SteamVR version to Beta, and old Linux version, but the result didt change.
+
+
+V logu (~/.steam/steam/logs/vrcompositor.txt) som nasla 
+`CHmdWindowSDL: Failed to create direct mode surface`
