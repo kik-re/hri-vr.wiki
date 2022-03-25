@@ -42,7 +42,7 @@ In [readme of steam vr for linux repo](https://github.com/ValveSoftware/SteamVR-
 Things to try:
 [write xorg.conf](https://www.reddit.com/r/Vive/comments/c16q70/how_to_enable_steamvr_direct_mode_manually_within/)
 
-[check vulkan version](https://github.com/ValveSoftware/SteamVR-for-Linux)
+[check vulkan version](https://github.com/ValveSoftware/SteamVR-for-Linux) Vulkan version is ok, but it does not contatain direct display mode extension, which look like problem [here](https://www.reddit.com/r/Vive/comments/c16q70/how_to_enable_steamvr_direct_mode_manually_within/) .
 
 [update nvidia version](https://github.com/ValveSoftware/SteamVR-for-Linux)
 
