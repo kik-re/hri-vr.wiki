@@ -45,3 +45,5 @@ Things to try:
 [check vulkan version](https://github.com/ValveSoftware/SteamVR-for-Linux)
 
 [update nvidia version](https://github.com/ValveSoftware/SteamVR-for-Linux)
+
+[only thing from this tutorial we didnt done is installing nvidia graphics drivers, so we should try](https://www.cgl.ucsf.edu/chimera/data/linux-vr-oct2018/linuxvr.html)
