@@ -27,8 +27,8 @@ Back to [open vr headset ros](https://github.com/ConradKent/openvr_headset_ros) 
 - [x] openCV
 - [x] OpenGL/GLEW/SDL2
 - [x] Steam and SteamVR
-- [] OpenVR
-- [] ROS
+- [ ] OpenVR
+- [ ] ROS
 - [x] Gazebo
 
 I think openvr was installed as part of robotology superbuild, but i am not sure.
