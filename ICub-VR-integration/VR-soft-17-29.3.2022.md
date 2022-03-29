@@ -16,3 +16,5 @@ I will continue from part Install Process
 Installing [roboology superbuild ](https://github.com/robotology/robotology-superbuild#source-installation)to have YARP and iCubSim, iCUb models... on this powerfull laptop.
 
 And meanwhile Gazebo needed to be separatelly installed by this tutorial http://gazebosim.org/tutorials?tut=install_ubuntu. 
+
+Installation was without bigger problems, we have yarp, icubsim, gazebo on Predator.
