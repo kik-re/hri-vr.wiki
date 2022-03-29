@@ -22,7 +22,7 @@ Installation was without bigger problems, we have yarp, icubsim, gazebo on Preda
 
 ----------------------------------
 
-- [ ] openCV
+- [x] openCV
 
 I think openvr was installed as part of robotology superbuild, but i am not sure.
 
