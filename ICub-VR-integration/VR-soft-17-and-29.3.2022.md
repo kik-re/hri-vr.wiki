@@ -18,3 +18,10 @@ Installing [roboology superbuild ](https://github.com/robotology/robotology-supe
 And meanwhile Gazebo needed to be separatelly installed by this tutorial http://gazebosim.org/tutorials?tut=install_ubuntu. 
 
 Installation was without bigger problems, we have yarp, icubsim, gazebo on Predator.
+
+
+----------------------------------
+
+I think openvr was installed as part of robotology superbuild, but i am not sure.
+
+I need to install ros noetic first.
