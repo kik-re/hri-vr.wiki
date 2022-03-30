@@ -30,7 +30,12 @@ Back to [open vr headset ros](https://github.com/ConradKent/openvr_headset_ros) 
 - [x] OpenGL/GLEW/SDL2
 - [x] Steam and SteamVR
 - [x] OpenVR prerequisities SDL2 and GLEW installed via apt
-- [x] OpenVR - I think openvr was installed as pat of robotology superbuild, but i am not sure.
+- [x] OpenVR - bug https://github.com/ValveSoftware/openvr/issues/1594 manually solved
 - [x] ROS - tutorial forwarding to [this page](http://wiki.ros.org/noetic/Installation/Ubuntu) and the first step is [this tutorial](https://help.ubuntu.com/community/Repositories/Ubuntu)
 - [x] Gazebo
-- [ ] Set up a Catkin Workspace
+- [x] Set up a Catkin Workspace
+
+
+Install process
+- [x] TurtleBot - there was one step missing in tutorial :  git clone https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git
+
