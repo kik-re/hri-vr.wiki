@@ -22,12 +22,14 @@ Installation was without bigger problems, we have yarp, icubsim, gazebo on Preda
 
 ----------------------------------
 
+29.-30.3.2022 
+
 Back to [open vr headset ros](https://github.com/ConradKent/openvr_headset_ros) installation :
 
 - [x] openCV
 - [x] OpenGL/GLEW/SDL2
 - [x] Steam and SteamVR
 - [x] OpenVR prerequisities SDL2 and GLEW installed via apt
-- [ ] OpenVR - I think openvr was installed as part of robotology superbuild, but i am not sure.
+- [x] OpenVR - I think openvr was installed as pat of robotology superbuild, but i am not sure.
 - [ ] ROS - tutorial forwarding to [this page](http://wiki.ros.org/noetic/Installation/Ubuntu) and the first step is [this tutorial](https://help.ubuntu.com/community/Repositories/Ubuntu)
 - [x] Gazebo
