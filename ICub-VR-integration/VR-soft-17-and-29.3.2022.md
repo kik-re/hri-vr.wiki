@@ -47,3 +47,19 @@ CMake Error at /opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:83 (find_pa
   Could not find a package configuration file provided by "openvr_ros"
 ```
 
+so i found openvr ros repo https://github.com/sharif1093/openvr_ros , clone to catkin_ws/src and run catkin_make and this error occured
+
+```
+CMake Error at /home/sabina/catkin_ws/devel/share/openvr_ros/cmake/openvr_rosConfig.cmake:173 (message):
+  Project 'openvr_headset_ros' tried to find library 'openvr_ros'.  The
+  library is neither a target nor built/installed properly.  Did you compile
+  project 'openvr_ros'? Did you find_package() it before the subdirectory
+  containing its code is included?
+Call Stack (most recent call first):
+  /opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)
+  openvr_headset_ros/CMakeLists.txt:10 (find_package)
+```
+
+
+
+
