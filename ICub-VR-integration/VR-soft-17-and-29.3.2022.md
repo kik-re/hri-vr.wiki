@@ -33,4 +33,4 @@ Back to [open vr headset ros](https://github.com/ConradKent/openvr_headset_ros) 
 - [x] OpenVR - I think openvr was installed as pat of robotology superbuild, but i am not sure.
 - [x] ROS - tutorial forwarding to [this page](http://wiki.ros.org/noetic/Installation/Ubuntu) and the first step is [this tutorial](https://help.ubuntu.com/community/Repositories/Ubuntu)
 - [x] Gazebo
-- [] Set up a Catkin Workspace
+- [ ] Set up a Catkin Workspace
