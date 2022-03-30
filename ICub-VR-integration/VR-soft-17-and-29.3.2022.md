@@ -68,8 +68,18 @@ I will try to install prerequisities of [OpenVR ros](https://github.com/sharif10
 - [x]  Install udev.rules - chcked that rules ( /lib/udev/rules.d/60-steam-vr.rules) are as they should be
 - [x] Install OpenVR - was already installed
 - [x] Clone the openvr_ros package into your catkin workspac
-- [ ] catkin_make - not woring
--
+- [ ] catkin_make - not working, end with error
+
+```
+/usr/bin/ld: /usr/local/lib/libopenvr_api.a(strtools_public.cpp.o): in function `Format[abi:cxx11](char const*, ...)':
+strtools_public.cpp:(.text+0x64e): undefined reference to `AssertMsg(bool, char const*)'
+/usr/bin/ld: strtools_public.cpp:(.text+0x7bc): undefined reference to `AssertMsg(bool, char const*)'
+collect2: error: ld returned 1 exit status
+make[2]: *** [openvr_ros/openvr_ros/CMakeFiles/track_publisher_node.dir/build.make:102: /home/sabina/catkin_ws/devel/lib/openvr_ros/track_publisher_node] Error 1
+make[1]: *** [CMakeFiles/Makefile2:1728: openvr_ros/openvr_ros/CMakeFiles/track_publisher_node.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2
+Invoking "make -j12 -l12" failed
+```
 
 
 
