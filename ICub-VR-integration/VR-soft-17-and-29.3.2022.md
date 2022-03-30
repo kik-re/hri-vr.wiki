@@ -41,7 +41,7 @@ Install process
 
 - [] Hector Quadrotor 
 
-- [ ] Install openvr_headset_ros 
+- [ ] Install openvr_headset_ros - failed
 ```
 CMake Error at /opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:83 (find_package):
   Could not find a package configuration file provided by "openvr_ros"
