@@ -61,5 +61,16 @@ Call Stack (most recent call first):
 ```
 
 
+I will try to install prerequisities of [OpenVR ros](https://github.com/sharif1093/openvr_ros). 
+
+- [x]  Install SteamCMD
+- [x]  Install SteamVR - was already installed
+- [x]  Install udev.rules - chcked that rules ( /lib/udev/rules.d/60-steam-vr.rules) are as they should be
+- [x] Install OpenVR - was already installed
+- [x] Clone the openvr_ros package into your catkin workspac
+- [ ] catkin_make - not woring
+-
+
+
 
 
