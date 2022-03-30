@@ -39,3 +39,6 @@ Back to [open vr headset ros](https://github.com/ConradKent/openvr_headset_ros) 
 Install process
 - [x] TurtleBot - there was one step missing in tutorial :  git clone https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git
 
+- [] Hector Quadrotor 
+
+- [ ] Install openvr_headset_ros 
