@@ -87,3 +87,9 @@ Trying to fix openVR code and make again.
 - when openning openvr in clion, ide found many errors, so i am not sure, if i really fixed it, probably not... some includes missing, some typo errors in function names and so on
 - especially pathtools.public.cpp has errors i dont know how to fix
 - so it looks like we need to find the way to fix open vr code
+
+----------------------------------------
+
+2.4.2022
+
+I tried to fix openVr program on my PC, able to compile and not overwriting standard assert.h .
