@@ -142,6 +142,10 @@ also fix by changing to
 
 `~/catkin_ws/src/openvr_ros/openvr_ros/model`
 
+in log there is meny of new errors
+
+`/usr/bin/env: ‘python’: No such file or directory` fix this by making soft link
+
 Back to :   
 
 - [ ] Install openvr_headset_ros
