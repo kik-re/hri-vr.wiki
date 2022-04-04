@@ -168,3 +168,4 @@ log file: /home/sabina/.ros/log/587580c2-b3ed-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
 Initiating shutdown!
 ```
 
+Solved the first error by [changing type in load_model.launch](https://answers.ros.org/question/357672/cannot-locate-node-of-type-state_publisher/)
