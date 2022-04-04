@@ -189,3 +189,6 @@ Invoking "cmake" failed
 ```
 
 Point : whatever i change in openvr_rosConfig.cmake when running catkin_make it willbe rewrited back.
+
+The first line says: 
+generated from catkin/cmake/template/pkgConfig.cmake.in
