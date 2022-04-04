@@ -102,6 +102,8 @@ I will try to install updated openVR on Predator.
 
 I installed updated version and then catkin_make ended successfully :smile: 
 
+So now i will try to test whether launching [openvr_ros](https://github.com/sharif1093/openvr_ros) works.
+
 Testing `roslaunch openvr_ros start.launch` openVR with headset failed.
 
 ``` ... logging to /home/sabina/.ros/log/5dfc41b0-b3e9-11ec-8b4b-1d87e7ec04bc/roslaunch-screamer-6282.log
@@ -165,7 +167,4 @@ process has finished cleanly
 log file: /home/sabina/.ros/log/587580c2-b3ed-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
 Initiating shutdown!
 ```
-Back to :   
-
-- [ ] Install openvr_headset_ros
 
