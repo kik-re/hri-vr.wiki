@@ -173,3 +173,13 @@ Solved the first error by [changing type in load_model.launch](https://answers.r
 Now, we can see hmd and controller in openVR.
 
 ![Screenshot_from_2022-04-04_12-20-36](uploads/bdb38434d3a6330a0f59951f00975c4c/Screenshot_from_2022-04-04_12-20-36.png)
+
+But this error is still here
+
+```
+REQUIRED process [rviz-6] has died!
+process has finished cleanly
+log file: /home/sabina/.ros/log/63b42b6a-b400-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
+Initiating shutdown!
+```
+
