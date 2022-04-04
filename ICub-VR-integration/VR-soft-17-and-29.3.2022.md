@@ -192,3 +192,5 @@ Point : whatever i change in openvr_rosConfig.cmake when running catkin_make it 
 
 The first line says: 
 generated from catkin/cmake/template/pkgConfig.cmake.in
+
+That fie does not exist, but maybe openvr_ros.pc has sth to do with this. >But f i change sth, after catkin make it chenges are returned back.
