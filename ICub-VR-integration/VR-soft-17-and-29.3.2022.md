@@ -169,3 +169,7 @@ Initiating shutdown!
 ```
 
 Solved the first error by [changing type in load_model.launch](https://answers.ros.org/question/357672/cannot-locate-node-of-type-state_publisher/)
+
+Now, we can see hmd and controller in openVR.
+
+![Screenshot_from_2022-04-04_12-20-36](uploads/bdb38434d3a6330a0f59951f00975c4c/Screenshot_from_2022-04-04_12-20-36.png)
