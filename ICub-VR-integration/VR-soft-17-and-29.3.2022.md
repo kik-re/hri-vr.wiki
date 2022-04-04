@@ -102,6 +102,20 @@ I will try to install updated openVR on Predator.
 
 I installed updated version and then catkin_make ended successfully :smile: 
 
+Testing `roslaunch openvr_ros start.launch` openVR with headset failed.
+
+``` ... logging to /home/sabina/.ros/log/5dfc41b0-b3e9-11ec-8b4b-1d87e7ec04bc/roslaunch-screamer-6282.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+
+Resource not found: digiexp_description
+ROS path [0]=/opt/ros/noetic/share/ros
+ROS path [1]=/home/sabina/catkin_ws/src
+ROS path [2]=/opt/ros/noetic/share
+The traceback for the exception was written to the log file
+ ```
+
 Back to :   
 
-- [ ] Install openvr_headset_ros - failed
+- [ ] Install openvr_headset_ros
