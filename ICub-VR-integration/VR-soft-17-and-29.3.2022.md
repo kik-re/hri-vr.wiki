@@ -93,3 +93,9 @@ Trying to fix openVR code and make again.
 2.4.2022
 
 I tried to fix openVr program on my PC, able to compile and not overwriting standard assert.h .
+
+-------------------------
+
+4.4. 2022
+
+I will try to install updated openVR on Predator.
