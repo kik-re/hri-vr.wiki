@@ -155,17 +155,6 @@ rviz opened, but there are still some errors
 
 ```
 ERROR: cannot launch node of type [robot_state_publisher/state_publisher]: Cannot locate node of type [state_publisher] in package [robot_state_publisher]. Make sure file exists in package path and permission is set to executable (chmod +x)
-
-Property::loadValue() TODO: error handling - unexpected QVariant type 0.
-Property::loadValue() TODO: error handling - unexpected QVariant type 0.
-Property::loadValue() TODO: error handling - unexpected QVariant type 0.
-Property::loadValue() TODO: error handling - unexpected QVariant type 0.
-Property::loadValue() TODO: error handling - unexpected QVariant type 0.
-
-REQUIRED process [rviz-6] has died!
-process has finished cleanly
-log file: /home/sabina/.ros/log/587580c2-b3ed-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
-Initiating shutdown!
 ```
 
 Solved the first error by [changing type in load_model.launch](https://answers.ros.org/question/357672/cannot-locate-node-of-type-state_publisher/)
@@ -173,13 +162,4 @@ Solved the first error by [changing type in load_model.launch](https://answers.r
 Now, we can see hmd and controller in openVR.
 
 ![Screenshot_from_2022-04-04_12-20-36](uploads/bdb38434d3a6330a0f59951f00975c4c/Screenshot_from_2022-04-04_12-20-36.png)
-
-But this error is still here
-
-```
-REQUIRED process [rviz-6] has died!
-process has finished cleanly
-log file: /home/sabina/.ros/log/63b42b6a-b400-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
-Initiating shutdown!
-```
 
