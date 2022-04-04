@@ -169,7 +169,7 @@ So now, openVR can run from ~/catkin_ws/devel like roslaunch openvr_ros start.la
 
 --------------------------
 
-Still have the same problem with openVr headset ros :disappointed: 
+Still have the same problem with making openVr headset ros :disappointed: 
 
 ```
 CMake Error at /home/sabina/catkin_ws/devel/share/openvr_ros/cmake/openvr_rosConfig.cmake:173 (message):
