@@ -163,3 +163,4 @@ Now, we can see hmd and controller in openVR.
 
 ![Screenshot_from_2022-04-04_12-20-36](uploads/bdb38434d3a6330a0f59951f00975c4c/Screenshot_from_2022-04-04_12-20-36.png)
 
+So now, openVR can run from ~/catkin_ws/devel like roslaunch openvr_ros start.launch.
