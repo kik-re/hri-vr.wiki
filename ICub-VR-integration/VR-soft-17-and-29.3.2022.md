@@ -146,6 +146,26 @@ in log there is meny of new errors
 
 `/usr/bin/env: ‘python’: No such file or directory` fix this by making soft link
 
+rviz opened, but there are still some errors
+
+![Screenshot_from_2022-04-04_10-01-59](uploads/4cd11bcce808afbc81fd54b43dec4670/Screenshot_from_2022-04-04_10-01-59.png)
+
+```  
+ERROR: cannot launch node of type [robot_state_publisher/state_publisher]: Cannot locate node of type [state_publisher] in package [robot_state_publisher]. Make sure file exists in package path and permission is set to executable (chmod +x)
+
+Property::loadValue() TODO: error handling - unexpected QVariant type 0.
+Property::loadValue() TODO: error handling - unexpected QVariant type 0.
+Property::loadValue() TODO: error handling - unexpected QVariant type 0.
+Property::loadValue() TODO: error handling - unexpected QVariant type 0.
+Property::loadValue() TODO: error handling - unexpected QVariant type 0.
+
+REQUIRED process [rviz-6] has died!
+process has finished cleanly
+log file: /home/sabina/.ros/log/587580c2-b3ed-11ec-8b4b-1d87e7ec04bc/rviz-6*.log
+Initiating shutdown!
+
+```
+
 Back to :   
 
 - [ ] Install openvr_headset_ros
