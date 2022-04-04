@@ -138,6 +138,10 @@ Invalid <param> tag: Cannot load command parameter [robot_description]: command 
 Param xml is <param name="robot_description" command="xacro --inorder $(arg model)"/>
 The traceback for the exception was written to the log file```
 
+also fix by changing to 
+
+`~/catkin_ws/src/openvr_ros/openvr_ros/model`
+
 Back to :   
 
 - [ ] Install openvr_headset_ros
