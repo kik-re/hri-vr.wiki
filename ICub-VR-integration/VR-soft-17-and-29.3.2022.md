@@ -116,6 +116,28 @@ ROS path [2]=/opt/ros/noetic/share
 The traceback for the exception was written to the log file
  ```
 
+i updated start.launch file to 
+
+`file="/home/sabina/catkin_ws/src/openvr_ros/openvr_ros/launch/load_model.launch"`
+
+and there is another error
+
+``` xacro: in-order processing became default in ROS Melodic. You can drop the option.
+redefining global symbol: pi
+when processing file: /home/sabina/catkin_ws/src/openvr_ros/openvr_ros/model/htc_vive.urdf.xacro
+included from: /home/sabina/catkin_ws/src/openvr_ros/openvr_ros/model/environment.urdf.xacro
+resource not found: digiexp_description
+ROS path [0]=/opt/ros/noetic/share/ros
+ROS path [1]=/home/sabina/catkin_ws/src
+ROS path [2]=/opt/ros/noetic/share
+when processing file: /home/sabina/catkin_ws/src/openvr_ros/openvr_ros/model/htc_vive.urdf.xacro
+included from: /home/sabina/catkin_ws/src/openvr_ros/openvr_ros/model/environment.urdf.xacro
+RLException: while processing /home/sabina/catkin_ws/src/openvr_ros/openvr_ros/launch/load_model.launch:
+Invalid <param> tag: Cannot load command parameter [robot_description]: command [['xacro', '--inorder', '/home/sabina/catkin_ws/src/openvr_ros/openvr_ros/model/environment.urdf.xacro']] returned with code [2]. 
+
+Param xml is <param name="robot_description" command="xacro --inorder $(arg model)"/>
+The traceback for the exception was written to the log file```
+
 Back to :   
 
 - [ ] Install openvr_headset_ros
