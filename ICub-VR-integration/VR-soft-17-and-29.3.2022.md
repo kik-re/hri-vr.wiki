@@ -99,3 +99,5 @@ I tried to fix openVr program on my PC, able to compile and not overwriting stan
 4.4. 2022
 
 I will try to install updated openVR on Predator.
+
+I installed updated version and then catkin_make ended successfully :smile: 
