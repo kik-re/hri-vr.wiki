@@ -194,3 +194,35 @@ The first line says:
 generated from catkin/cmake/template/pkgConfig.cmake.in
 
 That fie does not exist, but maybe openvr_ros.pc has sth to do with this. >But f i change sth, after catkin make it chenges are returned back.
+
+
+--------------------------------
+5.-7. 4. 
+
+We started t comuncate with Cat and Conrad and try to make updates to make soft run.
+
+
+------------------------------------
+7.-4.
+
+This someimes occurs when i try to launch app that use VR, for example testing on Astral Slidel
+![image](uploads/68d48c5ee4f3da80ea9311946787ba20/image.png)
+
+Trying to install such libs :
+
+- [x] libxtst.so.6 - sudo apt-get install libxtst6:i386
+- [ ] libxrandr.so.2 
+- [ ] libxrender.so.1
+- [ ] libxi.so.6
+- [ ] libgobjct-2.0.so.0
+- [ ] libglib-2.0.so.0
+- [ ] libgio-2.0.so.0
+- [ ] libgtk-x11-2.0.so.0
+- [ ] libpipewire-0.3.so.0
+- [ ] libpulsa.so.0
+- [ ] libgdk_pixbuf-2.0.so.0
+- [ ] libva.so.2
+- [ ] libva-drm.so.2
+- [ ] libva-x11.so.2  
+- [ ] libvdpau.so.1
+- [ ] libbz2.so.1.0
