@@ -203,7 +203,7 @@ We started t comuncate with Cat and Conrad and try to make updates to make soft 
 
 
 ------------------------------------
-7.-4.
+7.4.2022
 
 This someimes occurs when i try to launch app that use VR, for example testing on Astral Slidel
 ![image](uploads/68d48c5ee4f3da80ea9311946787ba20/image.png)
