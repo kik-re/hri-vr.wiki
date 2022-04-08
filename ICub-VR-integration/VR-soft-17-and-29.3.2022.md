@@ -256,3 +256,8 @@ i run
 yes, this is definitely doing something
 
 ![image](uploads/9f4f0c3ac9371abbe7dc84f402b4a6b2/image.png)
+
+installed 
+- libvdpau by sudo apt install libvdpau1:i386
+
+- 
