@@ -251,5 +251,5 @@ it think it worked bcs there are only these few errors now
 okay, so lets install other 32 bit libs.
 i run 
 - sudo apt-get install libbz2-1.0:i386
-
+- sudo apt install libva-x11-2:i386
 
