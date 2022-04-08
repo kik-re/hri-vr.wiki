@@ -261,3 +261,5 @@ installed
 - libvdpau by sudo apt install libvdpau1:i386
 
 - libva-drm by sudo apt install libva-drm2:i386
+
+- pipewire by [this tutorial ](https://linuxconfig.org/how-to-install-pipewire-on-ubuntu-linux)
