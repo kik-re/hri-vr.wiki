@@ -262,4 +262,4 @@ installed
 
 - libva-drm by sudo apt install libva-drm2:i386
 
-- pipewire by [this tutorial ](https://linuxconfig.org/how-to-install-pipewire-on-ubuntu-linux)
+- pipewire by [this tutorial ](https://linuxconfig.org/how-to-install-pipewire-on-ubuntu-linux) I think i will try and maybe finish tutorial if needed from lab tomorrow.
