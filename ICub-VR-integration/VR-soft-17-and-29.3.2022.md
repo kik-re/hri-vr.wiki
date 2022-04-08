@@ -235,3 +235,12 @@ E: Couldn't find any package by glob 'libpipewire-0.3-0'
 - [x] libva-x11.so.2  - (already installed)
 - [ ] libvdpau.so.1 - found only libvdpau-dev, instsalled by sudo apt-get install -y libvdpau-dev
 - [x] libbz2.so.1.0 - sudo apt-get install -y libbz2-1.0 (already installed)
+
+
+---------------------------------
+8.4. 
+
+installed libs, the same error occurs
+
+i found [this issue](https://askubuntu.com/questions/776080/error-you-are-missing-the-following-32-bit-libraries-and-steam-may-not-run-li)
+so i am installing 32b packages 
