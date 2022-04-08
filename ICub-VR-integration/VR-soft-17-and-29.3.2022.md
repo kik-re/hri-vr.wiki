@@ -211,18 +211,27 @@ This someimes occurs when i try to launch app that use VR, for example testing o
 Trying to install such libs :
 
 - [x] libxtst.so.6 - sudo apt-get install libxtst6:i386
-- [ ] libxrandr.so.2 
-- [ ] libxrender.so.1
-- [ ] libxi.so.6
-- [ ] libgobjct-2.0.so.0
-- [ ] libglib-2.0.so.0
-- [ ] libgio-2.0.so.0
-- [ ] libgtk-x11-2.0.so.0
+- [x] libxrandr.so.2 - looks like it was already installed
+- [x] libxrender.so.1 - looks like it was already installed
+- [x] libxi.so.6 - sudo apt-get install libxi6 libgconf-2-4
+- [x] libgobjct-2.0.so.0 - based on [this](https://packages.ubuntu.com/search?searchon=contents&keywords=libgobject-2.0.so.0&mode=exactfilename&suite=xenial&arch=any) this is part of libglib2.0-0 (already installed)
+- [x] libglib-2.0.so.0 - also this is part of libglib2.0-0 (already installed)
+- [x] libgio-2.0.so.0 - part of libglib2.0-dev package (already installed)
+- [x] libgtk-x11-2.0.so.0 - (already installed)
 - [ ] libpipewire-0.3.so.0
-- [ ] libpulsa.so.0
-- [ ] libgdk_pixbuf-2.0.so.0
-- [ ] libva.so.2
-- [ ] libva-drm.so.2
-- [ ] libva-x11.so.2  
-- [ ] libvdpau.so.1
-- [ ] libbz2.so.1.0
+```
+sabina@screamer:~$ sudo apt install libpipewire-0.3-0
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+E: Unable to locate package libpipewire-0.3-0
+E: Couldn't find any package by glob 'libpipewire-0.3-0'
+```
+
+- [ ] libpulsa.so.0 - found only libpulse-dev (already installed)
+- [ ] libgdk_pixbuf-2.0.so.0 - found only libgdk-pixbuf2.0-dev (already installed)
+- [ ] libva.so.2 - found only libva-dev package, installed by sudo apt-get install -y libva-dev 
+- [x] libva-drm.so.2 - (already installed)
+- [x] libva-x11.so.2  - (already installed)
+- [ ] libvdpau.so.1 - found only libvdpau-dev, instsalled by sudo apt-get install -y libvdpau-dev
+- [x] libbz2.so.1.0 - sudo apt-get install -y libbz2-1.0 (already installed)
