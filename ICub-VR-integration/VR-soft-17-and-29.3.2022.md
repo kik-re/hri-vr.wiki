@@ -253,3 +253,6 @@ i run
 - sudo apt-get install libbz2-1.0:i386
 - sudo apt install libva-x11-2:i386
 
+yes, this is definitely doing something
+
+![image](uploads/9f4f0c3ac9371abbe7dc84f402b4a6b2/image.png)
