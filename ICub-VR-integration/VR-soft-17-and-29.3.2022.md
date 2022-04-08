@@ -247,3 +247,9 @@ so i am installing 32b packages by sudo apt update && sudo apt install libxtst6:
 
 it think it worked bcs there are only these few errors now
 ![image](uploads/2094e53eb374eb67fc9ec4025ca7ef62/image.png)
+
+okay, so lets install other 32 bit libs.
+i run 
+- sudo apt-get install libbz2-1.0:i386
+
+
