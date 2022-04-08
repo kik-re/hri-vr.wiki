@@ -243,4 +243,7 @@ E: Couldn't find any package by glob 'libpipewire-0.3-0'
 installed libs, the same error occurs
 
 i found [this issue](https://askubuntu.com/questions/776080/error-you-are-missing-the-following-32-bit-libraries-and-steam-may-not-run-li)
-so i am installing 32b packages 
+so i am installing 32b packages by sudo apt update && sudo apt install libxtst6:i386 libxrandr2:i386 libglib2.0-0:i386 libgtk2.0-0:i386 libpulse0:i386 libgdk-pixbuf2.0-0:i386 -y
+
+it think it worked bcs there are only these few errors now
+![image](uploads/2094e53eb374eb67fc9ec4025ca7ef62/image.png)
