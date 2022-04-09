@@ -277,3 +277,4 @@ The tutorial with pipewire didnt work.
 We are not able to launch any app in steamvr
 
 ![image](uploads/848f3d252b0550e098c5579811a3d3dd/image.png)
+![image](uploads/5311d02d3f36b4eba232195794f3b6a0/image.png)
