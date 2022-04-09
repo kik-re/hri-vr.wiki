@@ -268,7 +268,10 @@ installed
 
 so probably we need to finish tutorial.
 
+The tutorial with pipewire didnt work.
 
+- after instalation sound doesnt work
+- when running `pactl info` error occured
 ----------------------------------------------
 
 We are not able to launch any app in steamvr
