@@ -12,3 +12,4 @@ make[1]: *** [CMakeFiles/Makefile2:205: CMakeFiles/GazeboYARPPlugins.dir/all] Er
 make: *** [Makefile:95: all] Error 2
 
 ```
+
