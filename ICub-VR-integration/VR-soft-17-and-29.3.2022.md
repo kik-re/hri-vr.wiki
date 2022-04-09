@@ -267,3 +267,10 @@ installed
 ![image](uploads/02ac77c94a412ac67ea5edadce04d38b/image.png)
 
 so probably we need to finish tutorial.
+
+
+----------------------------------------------
+
+We are not able to launch any app in steamvr
+
+![image](uploads/848f3d252b0550e098c5579811a3d3dd/image.png)
