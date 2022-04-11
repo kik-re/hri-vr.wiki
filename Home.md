@@ -8,3 +8,5 @@ Currently exploring the role of presence and gaze in cueing experiment with 3 fo
 * Telepresent
 * Physical
 * Virtual reality
+
+This wiki currently contains notes on the robotic implementation of the HRI experiment by Sabina Samporová.
